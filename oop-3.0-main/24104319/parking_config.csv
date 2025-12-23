@@ -1,0 +1,5 @@
+config_key,config_value
+price_per_hour,5000
+price_per_day,50000
+free_minutes,0
+parking_spots,"A1,A2,A3,B1,B2,B3,C1,C2,C3"

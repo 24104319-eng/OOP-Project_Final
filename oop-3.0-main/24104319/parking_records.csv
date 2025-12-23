@@ -1,0 +1,3 @@
+ticket_id,license_plate,checkin_time,checkout_time,parking_spot,total_cost,status,username
+TKT20251223101118,30X1-4759,2025-12-23 10:11:18,2025-12-23 10:21:08,A1,5000,checked_out,staff
+TKT20251223101834,30N3-5678,2025-12-23 10:18:34,,A2,0,checked_in,staff

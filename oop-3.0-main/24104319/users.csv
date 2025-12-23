@@ -1,0 +1,7 @@
+username,password,fullname,phone,email,license_plate,role,approved
+manager,manager123,Quản Lý Hệ Thống,0123456789,manager@parking.com,,manager,True
+theanh,1,Nguyen The Anh,0868813326,tanh@gmail.com,30X1-4759,driver,True
+theanh0912,1,Nguyen The Anh,0868813326,t@gmail.com,,staff,True
+nta,1, NTA, 0384272555,1@gmail.com,29v5-60105,driver,True
+theanh111,1,nta,08,t@gmail.com,30x1-48888,driver,True
+theanh1234,1,Nguyen The Anh,0878813336,t@gmail.com,30N3-5678,driver,True

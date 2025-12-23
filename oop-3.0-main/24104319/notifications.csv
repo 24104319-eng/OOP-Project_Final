@@ -1,0 +1,4 @@
+notification_id,username,message,timestamp,read_status
+NOTIF20251223101118,theanh,"Xe 30X1-4759 vừa check-in, tại A1. Mã vé: TKT20251223101118",2025-12-23 10:11:18,read
+NOTIF20251223101834,theanh1234,"Xe 30N3-5678 vừa check-in, tại A2. Mã vé: TKT20251223101834",2025-12-23 10:18:34,read
+NOTIF20251223102108,theanh,"Xe 30X1-4759 vừa check-out. Tổng cước: 5,000 VND",2025-12-23 10:21:08,read
